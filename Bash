@@ -1,0 +1,17 @@
+# 1. تهيئة ملفات Git
+git init
+
+# 2. إضافة جميع الملفات التي قمنا ببرمجتها
+git add .
+
+# 3. حفظ التغييرات
+git commit -m "Initial commit - Nudee Platform Complete System"
+
+# 4. تغيير الفرع إلى main
+git branch -M main
+
+# 5. ربط المشروع بالمستودع الذي أنشأته (استبدل الرابط برابطك الحقيقي)
+git remote add origin https://github.com/USERNAME/nudee-platform.git
+
+# 6. رفع الملفات
+git push -u origin main
